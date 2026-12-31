@@ -250,5 +250,19 @@
     "price": "$135.00",
     "last_alert": null,
     "last_seen": "2026-12-28T22:43:43.836694+00:00"
+  },
+  "good_games:14649119539564": {
+    "title": "Japanese Pokemon Crimson Haze Booster Box",
+    "in_stock": false,
+    "price": "$189.00",
+    "last_alert": null,
+    "last_seen": "2026-12-31T03:00:32.874562+00:00"
+  },
+  "good_games:14643087933804": {
+    "title": "Japanese Pokemon Terastal Festival Booster Box",
+    "in_stock": false,
+    "price": "$249.00",
+    "last_alert": null,
+    "last_seen": "2026-12-31T03:00:32.874562+00:00"
   }
 }
