@@ -256,7 +256,7 @@
     "in_stock": false,
     "price": "$189.00",
     "last_alert": null,
-    "last_seen": "2026-12-31T03:00:32.874562+00:00"
+    "last_seen": "2026-12-31T10:34:42.795378+00:00"
   },
   "good_games:14643087933804": {
     "title": "Japanese Pokemon Terastal Festival Booster Box",
@@ -264,5 +264,12 @@
     "price": "$249.00",
     "last_alert": null,
     "last_seen": "2026-12-31T03:00:32.874562+00:00"
+  },
+  "good_games:15449909723500": {
+    "title": "Pokemon 30th Celebration Chinese Booster Pack",
+    "in_stock": false,
+    "price": "$10.00",
+    "last_alert": null,
+    "last_seen": "2026-12-31T10:34:42.795378+00:00"
   }
 }
